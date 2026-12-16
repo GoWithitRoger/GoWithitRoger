@@ -21,7 +21,7 @@ Research on what the sound of a voice adds to a transcript, and what people reve
 </td>
 <td>
 
-Lets AI coding assistants on one Mac message each other and take turns on heavy work
+A lightweight communication bus and job scheduler that lets AI agents and coding tools on one Mac organize themselves, message each other, and budget and queue heavy work
 
 </td>
 </tr>
