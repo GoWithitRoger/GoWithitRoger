@@ -1,3 +1,5 @@
+### Projects
+
 <table>
 <tr>
 <td>
@@ -31,7 +33,7 @@ Lets AI coding assistants on one Mac message each other and take turns on heavy 
 </td>
 <td>
 
-Predicts when the school bus will reach our stop, as a range
+A progressive web app that uses traffic and historical data to forecast school bus arrival time
 
 </td>
 </tr>
@@ -48,6 +50,8 @@ A browser extension that keeps Amazon returns from missing their deadlines
 </td>
 </tr>
 </table>
+
+### Small tools
 
 - [ice-storm-monitor](https://github.com/GoWithitRoger/ice-storm-monitor): estimates ice buildup and wind risk from hourly forecasts
 - [media-meta](https://github.com/GoWithitRoger/media-meta): reads details from media files and works out when they were likely recorded
